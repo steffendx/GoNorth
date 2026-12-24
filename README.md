@@ -161,3 +161,6 @@ GoNorth uses the following libraries:
  * [Puppeteer](https://github.com/GoogleChrome/puppeteer) licensed under Apache License 2.0
  * [Scriban](https://github.com/lunet-io/scriban) licensed under BSD-2
  * [CsvHelper](https://github.com/JoshClose/CsvHelper) licensed under Microsoft Public License (Ms-PL)
+## Unreal Engine Importer
+
+See [`GoNorth-UnrealImporter/`](GoNorth-UnrealImporter/) for a UE 5.9 plugin that imports GoNorth JSON exports (NPCs, items, skills, dialogs, state machines) into `UGoNorthObjectDataAsset` DataAssets.
