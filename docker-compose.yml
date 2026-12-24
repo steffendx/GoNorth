@@ -10,7 +10,7 @@ services:
       - TaskImages:/app/TaskImages
       - SkillImages:/app/SkillImages
     ports:
-     - 5000:80
+     - 5000:8080
   mongo:
     image: 'mongo'
     volumes:

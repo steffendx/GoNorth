@@ -6,3 +6,5 @@ dbdata/
 **/.vs
 .dotnet
 .Microsoft.DotNet.ImageBuilder
+
+GoNorth-UnrealImporter
