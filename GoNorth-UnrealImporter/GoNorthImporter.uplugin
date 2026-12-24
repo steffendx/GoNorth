@@ -1,0 +1,16 @@
+{
+	"FileVersion": 3,
+	"Version": 100,
+	"VersionName": "0.1.0",
+	"FriendlyName": "GoNorth Importer",
+	"Description": "Imports GoNorth JSON exports (NPCs, items, skills, dialogs, state machines) into Unreal DataAssets. See https://github.com/steffendx/GoNorth",
+	"Category": "Content",
+	"CreatedBy": "EveningToForget",
+	"EnabledByDefault": false,
+	"IsExperimental": true,
+	"Modules": [
+		{ "Name": "GoNorthImporter", "Type": "Runtime", "LoadingPhase": "Default" },
+		{ "Name": "GoNorthImporterEditor", "Type": "Editor", "LoadingPhase": "Default" }
+	],
+	"Editor": true
+}

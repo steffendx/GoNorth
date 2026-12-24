@@ -1,0 +1,107 @@
+{
+  "Id": "npc-001",
+  "ProjectId": "proj-1",
+  "TemplateId": "",
+  "Name": "Lyra the Guide",
+  "ParentFolderId": "",
+  "ImageFile": "",
+  "ThumbnailImageFile": "",
+  "Fields": [
+    {
+      "Id": "f1",
+      "FieldType": 1,
+      "CreatedFromTemplate": false,
+      "Name": "Level",
+      "Value": "3",
+      "AdditionalConfiguration": ""
+    },
+    {
+      "Id": "f2",
+      "FieldType": 2,
+      "CreatedFromTemplate": false,
+      "Name": "Homeland",
+      "Value": "Ashen Vale",
+      "AdditionalConfiguration": ""
+    }
+  ],
+  "Tags": [
+    "Guide",
+    "Merchant"
+  ],
+  "IsImplemented": false,
+  "ModifiedOn": "2026-12-24T00:00:00+00:00",
+  "ModifiedBy": "test",
+  "IsPlayerNpc": false,
+  "NameGenTemplate": "",
+  "Inventory": [],
+  "Skills": [],
+  "DailyRoutine": [],
+  "Dialog": {
+    "Id": "dlg-001",
+    "ProjectId": "proj-1",
+    "RelatedObjectId": "npc-001",
+    "Link": [
+      {
+        "SourceNodeId": "n1",
+        "SourceNodePort": "out",
+        "TargetNodeId": "n2",
+        "TargetNodePort": "in",
+        "Label": "",
+        "Vertices": []
+      }
+    ],
+    "PlayerText": [
+      {
+        "Id": "n1",
+        "X": 0.0,
+        "Y": 0.0,
+        "Text": "What is this place?"
+      }
+    ],
+    "NpcText": [
+      {
+        "Id": "n2",
+        "X": 200.0,
+        "Y": 0.0,
+        "Text": "Ashen Vale, traveller."
+      }
+    ],
+    "Choice": [],
+    "Action": [],
+    "Condition": [],
+    "Reference": [],
+    "IsImplemented": false,
+    "ModifiedOn": "2026-12-24T00:00:00+00:00",
+    "ModifiedBy": "test"
+  },
+  "StateMachine": {
+    "Id": "sm-001",
+    "ProjectId": "proj-1",
+    "RelatedObjectId": "npc-001",
+    "Start": [],
+    "End": [],
+    "State": [
+      {
+        "Id": "s1",
+        "Name": "Idle",
+        "Description": "Waiting",
+        "ScriptType": 0,
+        "ScriptName": "",
+        "ScriptNodeGraph": null,
+        "ScriptCode": "",
+        "DontExportToScript": false
+      }
+    ],
+    "Link": [
+      {
+        "Label": "",
+        "SourceNodeId": "s1",
+        "TargetNodeId": "s1",
+        "Vertices": []
+      }
+    ],
+    "ModifiedOn": "2026-12-24T00:00:00+00:00",
+    "ModifiedBy": "test"
+  },
+  "ExportSnippets": []
+}
